@@ -1,0 +1,2 @@
+# Redirect API calls to your backend
+/api/*  https://api.quizmaster.example.com/:splat  200
